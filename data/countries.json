@@ -1,0 +1,368 @@
+{
+  "countries": [
+    {
+      "country": "France",
+      "city": "Paris",
+      "cityVisited": "Paris",
+      "emoji": "FR",
+      "id": 1,
+
+      "latitude": 48.8575,
+      "longitude": 2.3514,
+
+      "rivers": ["Rhine", "Seine", "Rhone", "Loire", "Vienne", "Meuse"],
+      "museums": [
+        "Louvre Museum",
+        "Château de Chantilly",
+        "Perfume Museum",
+        "Marc Chagall National Museum",
+        "Musée National Picasso-Paris",
+        "Claude Monet's House and Gardens",
+        "Bayeux Tapestry Museum"
+      ],
+      "palaces": [
+        "Palace of Versailles",
+        "Luxembourg Palace",
+        "Grand Trianon",
+        "Château de Rambouillet",
+        "Grand Trianon",
+        "Domaine National du Palais-Royal"
+      ],
+      "TGVTrains": [
+        "Charles de Gaulle Airport 2 TGV",
+        "Gare du Nord",
+        "Gare de Lyon",
+        "Mâcon-Loché TGV train station",
+        "Lyon Saint-Exupéry TGV",
+        "Mâcon-Loché TGV train station"
+      ],
+      "localTrains": [
+        "Lyon Part Dieu",
+        "Gare du Nord",
+        "Gare de Lyon",
+        "Marseille Saint-Charles"
+      ],
+      "shopping": [
+        "Galeries Lafayette Haussmann",
+        "Gucci Galeries Lafayette",
+        "Centre Commercial Beaugrenelle"
+      ],
+      "food": {
+        "restaurantsList": [
+          "Osteria Degli Amici",
+          "Louisette",
+          "Bistro L'Olivier",
+          "Les Bariolés de Maud",
+          "Bistrot Instinct"
+        ],
+        "cafesList": [
+          "Jozi Brunch",
+          "Le Boissy d'Anglas",
+          "Azur Café",
+          " Strada Café",
+          "Holybelly",
+          "Café Francoeur"
+        ],
+        "foodTrucks": [
+          "Le Réfectoire",
+          "Le Camion qui Fume - Odéon",
+          "La Brigade Food Truck",
+          "New Soul Food",
+          "Le Camion Gourmand"
+        ],
+        "groceryStoresList": [
+          "La Vallée Village",
+          "Carrefour Market",
+          "La Grande Épicerie de Paris",
+          "Market Paris Sèvres",
+          "Carrefour City",
+          "Monoprix"
+        ]
+      },
+      "perfumeStores": [
+        "Dover Street Parfums Market",
+        "Maître Parfumeur et Gantier",
+        "Fragonard Boutique Saint-Germain",
+        "Parfums de Paris International"
+      ],
+      "impSites": [
+        "Eiffel Tower",
+        "Arc de Triomphe",
+        "Napoleon's Tomb",
+        "Jardin du Luxembourg"
+      ]
+    },
+    {
+      "country": "Belgium",
+      "city": "Brussels",
+      "cityVisited": "Brussels",
+      "emoji": "BR",
+      "id": 2,
+
+      "latitude": 50.8477,
+      "longitude": 4.3572,
+
+      "rivers": ["Scheldt", "La Senne", "Leie", "Chiers", "Ourthe", "Meuse"],
+      "museums": [
+        "Brussels City Museum",
+        "Art & History Museum",
+        "Museum of Illusions Brussels",
+        "Comics Art Museum",
+        "Magritte Museum",
+        "Choco-Story Brussels",
+        "Museum of Illusions Brussels",
+        "Tintin Museum"
+      ],
+      "palaces": [
+        "Royal Palace of Brussels",
+        "Palace of the Prince-Bishops",
+        "Palace Of The Count Of Flanders",
+        "Grand Place",
+        "Castle of the Counts",
+        "Palais de Charles de Lorraine"
+      ],
+      "TGVTrains": [
+        "Brux.-Midi/Brus.-Zuid",
+        "Brussel-Centraal",
+        "Brussel-Luxemburg",
+        "Antwerpen-Centraal station",
+        "Brussel-Noord",
+        "Eurostar Brussels Terminal"
+      ],
+      "localTrains": [
+        "Brussel-Noord",
+        "Liege-Guillemins",
+        "Brussel Noordstation",
+        "Forest-Midi / Vorst-Zuid"
+      ],
+      "shopping": [
+        "Anspach Shopping Center",
+        "Royal Gallery of Saint Hubert",
+        "The Mint Brussels",
+        "Passage du Nord",
+        "Tintin shop",
+        "Elisabeth",
+        "Belgian Chocolate Workshop in Brussels"
+      ],
+      "food": {
+        "restaurantsList": [
+          "Op de Brusse",
+          "Hashtag Burgers & Brunch",
+          "Brasserie Grimbergen Bruxelles",
+          "Thaiburi",
+          "The Noodle Bar Brussels"
+        ],
+        "cafesList": [
+          "Kaffabar",
+          "Peck 47",
+          "Chicago Cafe",
+          "Boulangerie Charli",
+          "Corica",
+          "Café Capitale",
+          "My Little Cup",
+          "Aksum Coffee House",
+          " Lloyd Coffee Eatery - Cimetière d'Ixelles"
+        ],
+        "foodTrucks": [
+          "Urban Cook",
+          "Sin Street Food",
+          "Gio's Strada",
+          "Les Saveurs du Soleil",
+          "Fresh Cooking"
+        ],
+        "groceryStoresList": [
+          "Carrefour market Saint Honoré",
+          "Kam Yuen Supermarket",
+          "Carrefour Express",
+          "Brussels Market",
+          "Espace market",
+          "Proxy Delhaize Marolles"
+        ]
+      },
+      "perfumeStores": [
+        "Senteurs d'Ailleurs",
+        "Parfum d'Ambre",
+        "The perfumer of Brussels - Pure Editions",
+        "Alternative Parfum Bruxelles"
+      ],
+      "impSites": ["European Parliament", "Nato Headquarters"]
+    },
+    {
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "cityVisited": "Amsterdam",
+      "emoji": "AM",
+      "id": 3,
+
+      "latitude": 52.3676,
+      "longitude": 4.9041,
+
+      "rivers": ["Rhine", "Ems", "Scheldt", "Noord", "Spui", "Meuse"],
+      "museums": [
+        "Rembrandt House Museum",
+        "National Maritime Museum",
+        "Rijksmuseum",
+        "Amsterdam Museum",
+        "Van Gogh Museum",
+        "Stedelijk Museum Amsterdam",
+        "NEMO Science Museum"
+      ],
+      "palaces": ["Royal Palace Amsterdam", "The Amsterdam Dungeon"],
+      "TGVTrains": ["Amsterdam Centraal", "Amsterdam Zuid", "Centraal Station"],
+      "localTrains": [
+        "Amsterdam Zuid",
+        "Amsterdam Amstel",
+        "Amsterdam Central Railway Station",
+        "Centraal Station"
+      ],
+      "shopping": [
+        "Amsterdam The Style Outlets",
+        "Kalverpassage",
+        "Shopping Center Brazilië",
+        "Just Brands Factory Outlet"
+      ],
+      "food": {
+        "restaurantsList": [
+          "Dutch Pancake Masters",
+          "Celia Amsterdam",
+          "The Pantry",
+          "Takumi Ramen Kitchen Amsterdam",
+          " Celia Amsterdam"
+        ],
+        "cafesList": [
+          "Cafe CHA CHA",
+          "LOT61 Amsterdam Centraal Station",
+          " Milky Amsterdam",
+          "De Koffieschenkerij",
+          "Melly's Cookie Bar"
+        ],
+        "foodTrucks": [
+          "Vleesch Noch Visch",
+          "Foodhallen",
+          "Boer Geert",
+          "Beste Doner",
+          "Flo's Appetizing Amsterdam"
+        ],
+        "groceryStoresList": [
+          "Albert Heijn",
+          "Ekoplaza Foodmarqt",
+          "AH Gelderlandplein",
+          "Jumbo",
+          "Lidl"
+        ]
+      },
+      "perfumeStores": [
+        "Parfumerie Marjo",
+        "Perfume Lounge",
+        "JC Parfum",
+        "Aromatique Amsterdam"
+      ],
+      "impSites": [
+        "Rijksmuseum",
+        "Dam Square",
+        "Van Gogh Museum",
+        "Anne Frank House",
+        "Ripley's Believe It or Not!",
+        "Canal cruises",
+        "ganache Amsterdam"
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "city": "Geneva",
+      "cityVisited": "Chamonix(France)",
+      "emoji": "SW",
+      "id": 4,
+
+      "latitude": 46.2044,
+      "longitude": 6.1432,
+
+      "rivers": ["Rhine", "Rhone", "Reuss", "Aare", "Adige", "Saane/Sarine"],
+      "museums": [
+        "Lindt Home of Chocolate",
+        "Kunsthaus Zürich",
+        "CERN Science Gateway",
+        "Patek Phillipe Museum",
+        "Chaplin's World",
+        "Kunstmuseum Basel",
+        "The Olympic Museum"
+      ],
+      "palaces": [
+        "Chateau de Chillon",
+        "Gruyeres Castle",
+        "Castel Grande",
+        "Schloss Thun",
+        "Munot",
+        "Château de Tourbillon",
+        "Oberhofen Castle"
+      ],
+      "TGVTrains": [
+        "Geneva Cornavin",
+        "Lausanne",
+        "Zurich Hauptbahnhof",
+        "Basel SBB",
+        "Bern"
+      ],
+      "localTrains": [
+        "S-Bahn systems",
+        "TILO",
+        "RegionAlps",
+        "transN",
+        "Aargau S-Bahn"
+      ],
+      "shopping": [
+        "Fox Town Factory Stores",
+        "Manor GenèveKalverpassage",
+        "Glatt",
+        "Centre Commercial Balexert",
+        "Fribourg Centre",
+        "Sihlcity"
+      ],
+      "food": {
+        "restaurantsList": [
+          "Le Saint Antoine Pizzeria",
+          "Atmosphere",
+          "L'Index - Chamonix",
+          "Bighorn Bistro & Bakery",
+          "t, a Cajun salmonLa Fine Bouche"
+        ],
+        "cafesList": [
+          "Moody Coffee Roasters",
+          "Tete a the",
+          "Cafe Bluebird",
+          "Galerie Cafe des Aiguilles",
+          "Elevation 1904"
+        ],
+        "foodTrucks": [
+          "Café Alpin",
+          "Chez Marinette",
+          "K2meal",
+          "Stanley's Food Truck",
+          " La Tour de Pizz"
+        ],
+        "groceryStoresList": [
+          "Carrefour",
+          "Super U",
+          "Spar",
+          "Le Petit Casino",
+          "Marché U et Drive"
+        ]
+      },
+      "perfumeStores": [
+        "XXL-Parfum",
+        "Parfumerie Spitzenhaus",
+        "Swiss Luxury Store Dr.Portmann",
+        "Import Parfumerie"
+      ],
+      "impSites": [
+        "Läderach",
+        "Funky Chocolate Club Switzerland",
+        "La Chocolaterie de Genève",
+        "Rhine Falls",
+        "Chapel Bridge",
+        "Swiss National Park",
+        "Titlis Glacier Cave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+.app {
+  display: block;
+  gap: 30px;
+  justify-content: space-between;
+  padding: 20px 30px;
+}
+.app > h1 {
+  display: flex;
+  justify-content: center;
+  color: #80775c;
+  margin-top: 10px;
+}
+
+.app a {
+  display: inline-flex;
+  flex-direction: row;
+  padding: 20px 70px;
+  justify-content: center;
+}
+.link {
+  display: flex-inline;
+  font-size: 1.9rem;
+  color: rgb(233, 99, 26);
+}
+.section {
+  font-size: 1.4rem;
+  color: #3c3624ff;
+  padding: 30px;
+  margin: 30px;
+  border-radius: 5px;
+}
+
+.link:hover {
+  background-color: #d1b664ff;
+  color: rgb(102, 61, 61);
+  padding: 10px;
+  border-radius: 8px;
+}
+.nav {
+  font-size: 1.4rem;
+  color: #907219ff;
+  font-style: italic;
+}
+.nav:hover {
+  font-size: 1.6rem;
+  color: #574a24;
+  transition: 0.5s;
+  cursor: pointer;
+}

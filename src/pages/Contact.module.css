@@ -1,0 +1,56 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  padding: 15px;
+  font-size: 1.4rem;
+}
+.contact > h1 {
+  color: #80775c;
+}
+.contact > h3 {
+  color: #cca328ff;
+}
+.linkContact {
+  color: #cca328ff;
+  font-style: italic;
+}
+.linkContact:hover {
+  color: #3c3624ff;
+}
+@media (max-width: 250px) {
+  .contact,
+  .section {
+    background-color: white;
+    font-size: x-small;
+  }
+  h3 {
+    font-size: small;
+  }
+  h1 {
+    font-size: medium;
+  }
+  .linkHome,
+  .linkWelcome,
+  .linkContact {
+    font-size: small;
+  }
+}
+@media (max-width: 640px) {
+  .contact,
+  .section {
+    background-color: white;
+    font-size: small;
+  }
+  h3 {
+    font-size: medium;
+  }
+  h1 {
+    font-size: large;
+  }
+  .linkHome,
+  .linkWelcome,
+  .linkContact {
+    font-size: medium;
+  }
+}

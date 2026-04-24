@@ -1,0 +1,104 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 50vh;
+  margin-top: 80px;
+}
+.footerA {
+  display: flex;
+  background-color: #cbbd93;
+  width: 100vw;
+  height: 35vh;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+.footerB {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #645321;
+  color: beige;
+  justify-content: space-around;
+  align-items: center;
+  height: 20vh;
+  width: 100vw;
+  font-style: italic;
+  padding-bottom: 15px;
+}
+.footerA:hover,
+.footerB:hover {
+  color: #faf8f4;
+  font-size: larger;
+}
+
+.foot1 {
+  display: flex-block;
+  padding: 10px, 50px;
+  justify-content: left;
+  align-items: center;
+}
+.foot2 {
+  display: flex-block;
+  padding: 10px, 50px;
+  justify-content: right;
+  align-items: center;
+}
+.f1,
+.f2,
+.f3,
+.f4,
+.f5,
+.f6,
+.f7,
+.f8 {
+  color: rgb(210, 30, 30);
+}
+.f1:hover,
+.f2:hover,
+.f3:hover,
+.f4:hover,
+.f5:hover,
+.f6:hover,
+.f7:hover,
+.f8:hover {
+  color: rgb(102, 61, 61);
+  font-size: larger;
+  transition: 0.5s;
+}
+@media (max-width: 250px) {
+  .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    font-size: x-small;
+  }
+  .foot1,
+  .foot2 {
+    display: flex-block;
+    padding: 100px;
+  }
+  .f1,
+  .f2,
+  .f3,
+  .f4,
+  .f5,
+  .f6,
+  .f7,
+  .f8 {
+    color: #70d9b1;
+  }
+}
+@media (max-width: 640px) {
+  .footer {
+    justify-content: space-around;
+    align-items: center;
+    display: flex-block;
+    background-color: white;
+    font-size: small;
+  }
+}

@@ -1,0 +1,14 @@
+.mapContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--color-dark--2);
+
+  position: relative;
+}
+
+.map {
+  height: 100vh;
+  width: 100vw;
+}

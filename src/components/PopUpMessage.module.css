@@ -1,0 +1,6 @@
+.message {
+  display: flex;
+  max-width: max-content;
+  font-style: italic;
+  font-weight: bold;
+}

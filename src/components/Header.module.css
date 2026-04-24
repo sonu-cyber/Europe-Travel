@@ -1,0 +1,95 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  margin-bottom: -120px;
+}
+.headerA {
+  display: flex;
+  width: 100vw;
+  height: 15vh;
+  font-size: 3.2rem;
+  color: rgba(201, 201, 197, 0.673);
+  font-weight: 600;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #645321;
+}
+.headerB {
+  display: flex;
+  background-color: #cbbd93;
+  width: 100vw;
+  height: 45vh;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  margin-top: 0px;
+  font-size: 1.2rem;
+  z-index: 2000;
+}
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+.h7,
+.h8 {
+  color: rgb(210, 30, 30);
+}
+.h1:hover,
+.h2:hover,
+.h3:hover,
+.h4:hover,
+.h5:hover,
+.h6:hover,
+.h7:hover,
+.h8:hover {
+  color: rgb(102, 61, 61);
+  font-size: larger;
+  transition: 0.5s;
+}
+@media (max-width: 250px) {
+  .header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: white;
+    font-size: x-small;
+  }
+  .head1,
+  .head2 {
+    display: flex-block;
+    color: #70d9b1;
+    padding: 100px;
+  }
+  .h1,
+  .h2,
+  .h3,
+  .h4,
+  .h5,
+  .h6,
+  .h7,
+  .h8 {
+    color: #70d9b1;
+  }
+}
+@media (max-width: 640px) {
+  .header {
+    justify-content: space-around;
+    align-items: center;
+    display: flex-block;
+    padding: 50px;
+    background-color: white;
+    font-size: small;
+  }
+  .head1,
+  .head2 {
+    display: flex-block;
+    color: #70d9b1;
+    padding: 100px;
+  }
+}

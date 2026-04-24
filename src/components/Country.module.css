@@ -1,0 +1,92 @@
+.countries {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 30px;
+  margin: 0px 30px;
+  margin-bottom: -140px;
+  color: rgb(123, 123, 119);
+  font-size: 1.4rem;
+}
+.countries li {
+  list-style-type: none;
+  margin-bottom: 30px;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+.countries li:hover {
+  padding: 30px 40px;
+  font-size: 1.6rem;
+  box-shadow: 4px, 6px, grey;
+}
+
+.rivers {
+  display: flex;
+  gap: 10px;
+  color: #963f3f;
+  font-style: italic;
+}
+.museums
+  .palaces
+  .brand-shopping
+  .tgv-trains
+  .local-trains
+  .imp-sites
+  .perfumes {
+  display: flex;
+  gap: 5px;
+  color: #808080;
+}
+.linkHome,
+.linkNav {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  color: #907219ff;
+  font-size: 1.4rem;
+  font-style: italic;
+}
+.linkHome:hover {
+  font-size: 1.6rem;
+  transition: 0.5s;
+  color: #574a24;
+}
+.linkNav:hover {
+  color: #907219ff;
+  font-size: 1.6rem;
+  transition: 0.5s;
+}
+@media (max-width: 250px) {
+  .countries,
+  .country {
+    background-color: white;
+    font-size: x-small;
+  }
+  h3 {
+    font-size: small;
+  }
+  h1 {
+    font-size: medium;
+  }
+  .linkHome,
+  .linkNav {
+    font-size: small;
+  }
+}
+@media (max-width: 640px) {
+  .countries,
+  .country {
+    background-color: white;
+    font-size: small;
+  }
+  h3 {
+    font-size: medium;
+  }
+  h1 {
+    font-size: large;
+  }
+  .linkHome,
+  .linkNav {
+    font-size: medium;
+  }
+}

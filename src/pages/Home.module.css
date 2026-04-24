@@ -1,0 +1,97 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 30px;
+  margin: 30px;
+  font-size: 1.4rem;
+  color: #3c3624ff;
+}
+.home h1 {
+  display: flex;
+  justify-content: center;
+  color: #80775c;
+}
+.home h3 {
+  color: #cca328ff;
+}
+
+.home section:hover {
+  color: #69592cff;
+  font-size: 1.6rem;
+}
+.linkHome,
+.linkWelcome {
+  color: #907219ff;
+  font-size: 1.4rem;
+  font-style: italic;
+}
+.linkHome:hover {
+  color: #574a24;
+  font-size: larger;
+  transition: 0.5s;
+}
+
+.linkWelcome:hover {
+  color: #907219ff;
+  font-size: larger;
+  transition: 0.5s;
+}
+.country,
+.city {
+  color: #907219ff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.country:hover,
+.city:hover {
+  color: #574a24;
+  font-size: larger;
+  transition: 0.5s;
+}
+.transport {
+  color: rgb(198, 125, 73);
+  font-style: italic;
+}
+@media (max-width: 250px) {
+  .about,
+  .section {
+    background-color: white;
+    font-size: x-small;
+  }
+  h3 {
+    font-size: small;
+  }
+  h1 {
+    font-size: medium;
+  }
+  .linkHome,
+  .linkWelcome,
+  .linkContact,
+  .country,
+  .city {
+    font-size: small;
+  }
+}
+@media (max-width: 640px) {
+  .about,
+  .section {
+    background-color: white;
+    font-size: small;
+  }
+  h3 {
+    font-size: medium;
+  }
+  h1 {
+    font-size: large;
+  }
+  .linkHome,
+  .linkWelcome,
+  .linkContact,
+  .country,
+  .city {
+    font-size: medium;
+  }
+}

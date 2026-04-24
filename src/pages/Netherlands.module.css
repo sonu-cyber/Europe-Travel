@@ -1,0 +1,98 @@
+.netherlands {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.4rem;
+  padding: 20px 30px;
+  margin: 30px;
+}
+.netherlands > section {
+  font-size: 1.4rem;
+  color: #3c3624ff;
+  padding: 10px;
+  margin: 15px;
+  border-radius: 5px;
+}
+.netherlands > h1 {
+  color: #80775c;
+}
+.netherlands > h3 {
+  color: #cca328ff;
+}
+.linkNetherlands {
+  color: #907219ff;
+  font-size: 1.6rem;
+  font-style: italic;
+}
+.linkNetherlands:hover {
+  color: #574a24;
+  font-size: larger;
+  transition: 0.5s;
+}
+.linkApp,
+.linkTransport {
+  font-size: 1.5rem;
+  color: #907219ff;
+  font-style: italic;
+}
+.linkApp:hover,
+.linkTransport:hover {
+  color: #574a24;
+  font-size: larger;
+  transition: 0.5s;
+}
+.img {
+  width: 250px;
+  height: 200px;
+  margin-bottom: 10px;
+  border-radius: 10%;
+}
+.img:hover {
+  transition: 1.5s;
+  width: 265px;
+  height: 215px;
+}
+.images {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+@media (max-width: 250px) {
+  .netherlands,
+  .section {
+    background-color: white;
+    font-size: x-small;
+  }
+  h3 {
+    font-size: small;
+  }
+  h1 {
+    font-size: medium;
+  }
+  .linkNetherlands,
+  .linkApp,
+  .linkTrip,
+  .country,
+  .city {
+    font-size: small;
+  }
+}
+@media (max-width: 640px) {
+  .netherlands,
+  .section {
+    background-color: white;
+    font-size: small;
+  }
+  h3 {
+    font-size: medium;
+  }
+  h1 {
+    font-size: large;
+  }
+  .linkNetherlands,
+  .linkApp,
+  .linkTrip,
+  .country,
+  .city {
+    font-size: medium;
+  }
+}

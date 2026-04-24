@@ -1,0 +1,74 @@
+.transportation {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 30px;
+  margin: 30px;
+  font-size: 1.4rem;
+  color: #3c3624ff;
+}
+.transportation h1 {
+  display: flex;
+  justify-content: center;
+}
+.transportation h2 {
+  color: rgb(246, 132, 132);
+}
+.transportation h3 {
+  color: rgba(28, 148, 66, 1);
+}
+
+.transportation section:hover {
+  color: rgb(45, 120, 45);
+  font-size: 1.6rem;
+  transition: 0.5s;
+  box-shadow: 2px solid grey;
+}
+.link1 {
+  color: rgb(45, 120, 45);
+  font-style: italic;
+}
+.link2 {
+  color: rgb(198, 125, 73);
+  font-style: italic;
+}
+.link1:hover,
+.link2:hover {
+  color: #574a24;
+  transition: 0.5s;
+  font-size: larger;
+}
+.linkWelcome,
+.linkHome,
+.linkInfo {
+  font-size: 1.4rem;
+  color: #907219ff;
+  font-style: italic;
+}
+.linkWelcome:hover,
+.linkHome:hover,
+.linkInfo:hover {
+  color: #574a24;
+  font-size: larger;
+  transition: 0.5s;
+}
+.img {
+  width: 250px;
+  height: 200px;
+  margin-bottom: 10px;
+  border-radius: 10%;
+}
+.img:hover {
+  transition: 1.5s;
+  width: 265px;
+  height: 215px;
+}
+.images {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.span {
+  color: rgb(246, 132, 132);
+  font-style: italic;
+  font-weight: 600;
+}

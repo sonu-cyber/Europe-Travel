@@ -1,0 +1,101 @@
+.france {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.4rem;
+  padding: 20px 30px;
+  margin: 30px;
+}
+.france > h1 {
+  color: #80775c;
+}
+.france > h3 {
+  color: #cca328ff;
+}
+.france > section {
+  font-size: 1.4rem;
+  color: #3c3624ff;
+  padding: 10px;
+  margin: 15px;
+  border-radius: 5px;
+}
+.linkFrance,
+.linkTrip,
+.linkTransport {
+  font-size: 1.6rem;
+  color: #907219ff;
+
+  font-style: italic;
+}
+.linkFrance:hover,
+.linkTrip:hover,
+.linkTransport:hover {
+  font-size: larger;
+  transition: 0.5s;
+  color: #574a24;
+}
+.linkApp {
+  font-size: 1.5rem;
+  color: #574a24;
+  font-style: italic;
+}
+.linkApp:hover {
+  color: #907219ff;
+  font-size: larger;
+  transition: 0.5s;
+}
+.img {
+  width: 250px;
+  height: 200px;
+  margin-bottom: 10px;
+  border-radius: 10%;
+}
+.img:hover {
+  transition: 1.5s;
+  width: 265px;
+  height: 215px;
+}
+.images {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+@media (max-width: 250px) {
+  .france,
+  .section {
+    background-color: white;
+    font-size: x-small;
+  }
+  h3 {
+    font-size: small;
+  }
+  h1 {
+    font-size: medium;
+  }
+  .linkFrance,
+  .linkApp,
+  .linkTrip,
+  .country,
+  .city {
+    font-size: small;
+  }
+}
+@media (max-width: 640px) {
+  .france,
+  .section {
+    background-color: white;
+    font-size: small;
+  }
+  h3 {
+    font-size: medium;
+  }
+  h1 {
+    font-size: large;
+  }
+  .linkFrance,
+  .linkApp,
+  .linkTrip,
+  .country,
+  .city {
+    font-size: medium;
+  }
+}

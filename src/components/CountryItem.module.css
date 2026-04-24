@@ -1,0 +1,94 @@
+.countryItem {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 30px;
+  margin: 30px;
+  color: olive;
+  font-size: 1.4rem;
+}
+.countryItem .para {
+  color: rgb(145, 144, 141);
+}
+.eachCountry {
+  padding: 20px;
+  border: 2px solid #80775c;
+  border-radius: 8px;
+}
+.span {
+  color: #cca328ff;
+  padding: 0px 15px;
+}
+.city,
+.cityVisited,
+.emoji,
+.museums,
+.rivers,
+.palaces,
+.shopping,
+.tgvTrains,
+.localTrains,
+.impSites,
+.restaurantsList,
+.cafesList,
+.foodTrucks,
+.perfumeStores {
+  display: flex;
+  color: rgb(207, 67, 90);
+  font-style: italic;
+}
+@media (max-width: 250px) {
+  .countryItem,
+  .para,
+  .span,
+  .museums,
+  .palaces,
+  .shopping,
+  .restaurantsList,
+  .cafesList,
+  .foodTrucks,
+  .tgvTrains,
+  .localTrains,
+  .perfumeStores,
+  .impSites {
+    background-color: white;
+    font-size: x-small;
+  }
+  h3 {
+    font-size: small;
+  }
+  h1 {
+    font-size: medium;
+  }
+  .linkHome,
+  .linkWelcome {
+    font-size: small;
+  }
+}
+@media (max-width: 640px) {
+  .countryItem,
+  .para,
+  .span,
+  .museums,
+  .palaces,
+  .shopping,
+  .restaurantsList,
+  .cafesList,
+  .foodTrucks,
+  .tgvTrains,
+  .localTrains,
+  .perfumeStores,
+  .impSites {
+    background-color: white;
+    font-size: small;
+  }
+  h3 {
+    font-size: medium;
+  }
+  h1 {
+    font-size: large;
+  }
+  .linkHome,
+  .linkWelcome {
+    font-size: medium;
+  }
+}
