@@ -9,18 +9,18 @@ export default function Netherlands() {
             <h1>Netherlands</h1>
             <h3>Amsterdam</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Amsterdam\Amsterdam_Centraal_station.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_141901764.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_142532172.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_143011641.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_143239127.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_143522687.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_145219923.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_145239351.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_145431965.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_173542179.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_173707877.jpg" />
-                <img className={styles.img} src="\public\assets\Amsterdam\PXL_20250831_173939832.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\Amsterdam_Centraal_station.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_141901764.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_142532172.MP.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_143011641.MP.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_143239127.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_143522687.MP.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_145219923.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_145239351.MP.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_145431965.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_173542179.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_173707877.jpg" />
+                <img className={styles.img} src="\assets\Amsterdam\PXL_20250831_173939832.jpg" />
             </div>
 
             <section className={styles.section}>

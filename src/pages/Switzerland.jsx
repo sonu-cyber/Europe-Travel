@@ -9,39 +9,39 @@ export default function Switzerland() {
             <h1>Switzerland</h1>
             <h3>Geneva</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250904_091040535_Geneva.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250904_090910554_Geneva.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250904_090858071_Geneva.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250904_091040535_Geneva.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250904_090910554_Geneva.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250904_090858071_Geneva.jpg" />
             </div>
             <h3>Chamonix</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_180227132.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_120535724.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_134250402.jpg" />
-                <img className={styles.img} src=" \public\assets\Chamonix\PXL_20250903_114558816.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_085944519.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_104015856.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_115821517.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_115024805.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250901_143002269.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_180227132.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_120535724.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_134250402.jpg" />
+                <img className={styles.img} src=" \assets\Chamonix\PXL_20250903_114558816.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_085944519.MP.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_104015856.MP.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_115821517.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_115024805.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250901_143002269.jpg" />
 
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_110415865.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_120531605.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250901_151555167.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_103336600.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_105303239.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_114708355.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_134359442.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_134606201.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_134714174.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_085944519.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_112510473.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_120042267.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_110415865.MP.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_120531605.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250901_151555167.MP.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_103336600.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_105303239.MP.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_114708355.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_134359442.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_134606201.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_134714174.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_085944519.MP.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_112510473.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_120042267.jpg" />
             </div>
             <h3>Geneva to Chamonix:</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250902_102212869.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250904_073607643.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250902_102212869.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250904_073607643.jpg" />
             </div>
             <section className={styles.section}>
                 The bus ride from Geneva airport to Chamonix is a great experience. Pick up a snack from the airport and
@@ -57,18 +57,18 @@ export default function Switzerland() {
             </section>
             <h3>Montenvers Railway and Mer de Glace:</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Chamonix\montenvers_train_to_ice_cave.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_120006794.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_135323044_merdeglace.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_125019786_merdeglace.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\montenvers_train_to_ice_cave.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_120006794.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_135323044_merdeglace.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_125019786_merdeglace.jpg" />
                 <img
                     className={styles.img}
-                    src="\public\assets\Chamonix\public\assets\Chamonix\PXL_20250903_110418786_montenvers_train.jpg"
+                    src="\assets\Chamonix\public\assets\Chamonix\PXL_20250903_110418786_montenvers_train.jpg"
                 />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_135529203_merdeglace.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_125654152_merdeglace.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250904_082233290_merdeglace.jpg" />
-                <img className={styles.img} src="\public\assets\Chamonix\PXL_20250903_112510473.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_135529203_merdeglace.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_125654152_merdeglace.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250904_082233290_merdeglace.jpg" />
+                <img className={styles.img} src="\assets\Chamonix\PXL_20250903_112510473.jpg" />
             </div>
             <section className={styles.section}>
                 The rail ride to the ice cave Mer de Glace is an out-of-the-world-experience. It takes you from the

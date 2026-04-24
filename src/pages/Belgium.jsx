@@ -9,16 +9,16 @@ export default function Belgium() {
             <h1>Belgium</h1>
             <h3>Brussels</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250829_162924888.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250829_164532160.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250829_165012964.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250829_165111942.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250831_140305438.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250901_141530110.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250901_143002269.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250901_151555167.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250901_151555167.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250830_120427618.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250829_162924888.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250829_164532160.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250829_165012964.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250829_165111942.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250831_140305438.MP.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250901_141530110.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250901_143002269.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250901_151555167.MP.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250901_151555167.MP.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250830_120427618.jpg" />
             </div>
             <br />
             <h3>Brussels, the city:</h3>
@@ -36,7 +36,7 @@ export default function Belgium() {
             </section>
             <h3>Museum/Palaces:</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Brussels\PXL_20250831_140305438.MP.jpg" />
+                <img className={styles.img} src="\assets\Brussels\PXL_20250831_140305438.MP.jpg" />
             </div>
             <section className={styles.section}>
                 It is always good to at least have some places to visit on your mind. If you are not able to cover all
@@ -53,7 +53,7 @@ export default function Belgium() {
             <div className={styles.images}>
                 <img
                     className={styles.img}
-                    src="\public\assets\Brussels\brussels-metro-train-stopped-platform-600w-2555657773.webp"
+                    src="\assets\Brussels\brussels-metro-train-stopped-platform-600w-2555657773.webp"
                 />
             </div>
             <section className={styles.section}>

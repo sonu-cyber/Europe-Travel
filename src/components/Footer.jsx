@@ -38,9 +38,6 @@ export default function Footer() {
                     <Link className={styles.f8} to="/contact">
                         Contact
                     </Link>
-                    {/*   <Link className={styles.f1} to={"/mapFC?lat=45.9237&lng=6.8694"}>
-                    Map
-                </Link> */}
                 </div>
             </div>
             <div className={styles.footerB}>

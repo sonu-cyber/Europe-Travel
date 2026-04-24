@@ -9,12 +9,12 @@ export default function France() {
             <h1>France</h1>
             <h3>Paris</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250904_171938113.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_082501749.MP.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_090412502.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_091953444.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_092820101_Paris_museum.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250906_111843119.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250904_171938113.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_082501749.MP.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_090412502.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_091953444.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_092820101_Paris_museum.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250906_111843119.jpg" />
             </div>
             <h3>Paris, the city:</h3>
             <section className={styles.section}>
@@ -23,8 +23,8 @@ export default function France() {
             </section>
             <h3>TGV Trains:</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250904_130211443_TGV.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\TGV_Trains.jfif" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250904_130211443_TGV.jpg" />
+                <img className={styles.img} src="\assets\Paris\TGV_Trains.jfif" />
             </div>
             <section className={styles.section}>
                 You can take the TGV to Paris from Brussels. It is a very unique experience traveling in a high speed
@@ -35,7 +35,7 @@ export default function France() {
             <h3>Local Trains:</h3>
             <div className={styles.images}>
                 {" "}
-                <img className={styles.img} src="\public\assets\Paris\Trains1_Paris.jfif" />
+                <img className={styles.img} src="\assets\Paris\Trains1_Paris.jfif" />
             </div>
 
             <section className={styles.section}>
@@ -47,9 +47,9 @@ export default function France() {
             </section>
             <h3>Places to visit:</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="/public/assets/Paris/PXL_20250904_171658166.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_090412502.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250906_094241585.jpg" />
+                <img className={styles.img} src="/assets/Paris/PXL_20250904_171658166.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_090412502.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250906_094241585.jpg" />
             </div>
             <section className={styles.section}>
                 You can spend a lot of time at the Eiffel tower. You can grab a crepe or sandwich at the food trucks and
@@ -59,19 +59,19 @@ export default function France() {
             </section>
             <h3>Museums:</h3>
             <div className={styles.images}>
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_090415666.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_091706903.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_094821497.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250831_101645054.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_091953444.jpg" />
-                <img className={styles.img} src="\public\assets\ PXL_20250905_092006423.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_092006423.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_092010899_Paris_museum.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_092033459_Paris_museum.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_092248745_Paris_museum.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_092820101_Paris_museum.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_093305095.jpg" />
-                <img className={styles.img} src="\public\assets\Paris\PXL_20250905_093426554.MP_Paris_museum.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_090415666.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_091706903.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_094821497.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250831_101645054.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_091953444.jpg" />
+                <img className={styles.img} src="\assets\ PXL_20250905_092006423.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_092006423.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_092010899_Paris_museum.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_092033459_Paris_museum.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_092248745_Paris_museum.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_092820101_Paris_museum.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_093305095.jpg" />
+                <img className={styles.img} src="\assets\Paris\PXL_20250905_093426554.MP_Paris_museum.jpg" />
             </div>
 
             <section className={styles.section}></section>
