@@ -14,7 +14,7 @@ export default function NavPage() {
             <Link to="/mapFC">Find the Coordinates of a place</Link>
 
             <br />
-            <section className={styles.section1}>
+            <section className={styles.section}>
                 This page has a link to all the other pages. Click on the links above to read more....
                 <Link to="/app">Countries Visited</Link>
             </section>

@@ -1,96 +1,241 @@
 .belgium {
   display: flex;
+  min-width: 200px;
   flex-direction: column;
-  font-size: 1.4rem;
-  padding: 20px 30px;
-  margin: 30px;
-  color: #95865aff;
-}
-.belgium > section {
-  font-size: 1.4rem;
-  color: #3c3624ff;
-  padding: 10px;
-  margin: 15px;
-  border-radius: 5px;
+  font-size: 0.8rem;
+  padding: 5px 6px;
+  margin: 6px;
 }
 .belgium > h1 {
+  margin-top: 15px;
+  font-size: 1rem;
   color: #80775c;
 }
 .belgium > h3 {
+  font-size: 0.9rem;
   color: #cca328ff;
 }
-.linkBelgium {
-  font-size: 1.6rem;
-  color: #574a24;
+.belgium > .section {
+  font-size: 0.8rem;
+  color: #3c3624ff;
+  padding: 5px;
+  margin: 8px;
+  border-radius: 5px;
 }
-.linkBelgium:hover {
-  color: #907219ff;
-  font-size: larger;
-  transition: 0.5s;
+.btn {
+  display: flex;
+  min-width: 30px;
+  max-width: 350px;
+  padding: 5px;
+  font-size: 0.8rem;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(199, 96, 96);
 }
-.linkApp,
-.linkTransport {
-  font-size: 1.5rem;
 
+.linkBelgium,
+.linkApp,
+.linkTrip,
+.linkTransport,
+.city,
+.country {
+  font-size: 0.8rem;
   color: #907219ff;
+  font-style: italic;
 }
+.linkBelgium:hover,
 .linkApp:hover,
-.linkTransport:hover {
+.linkTrip:hover,
+.linkTransport:hover,
+.city:hover,
+.country:hover {
   color: #574a24;
   font-size: larger;
-  transition: 0.5s;
+  transition: 1.5s;
+  font-style: italic;
 }
-.img {
-  width: 250px;
-  height: 200px;
-  margin-bottom: 10px;
+
+.belgium .img {
+  flex: 1;
+  width: 50px;
+  height: 40px;
+  margin-bottom: 3px;
   border-radius: 50%;
 }
-.img:hover {
+.belgium .img:hover {
   transition: 1.5s;
-  width: 265px;
-  height: 215px;
+  width: 55px;
+  height: 45px;
+  border-radius: 50%;
 }
 .images {
   display: grid;
   gap: 10px;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
 }
-@media (max-width: 250px) {
-  .belgium,
-  .section {
-    background-color: white;
-    font-size: small;
+@media (min-width: 640px) {
+  .belgium > .section {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.2rem;
+    padding: 15px 20px;
+    margin: 20px;
   }
-  h3 {
-    font-size: small;
+  .belgium > h3 {
+    font-size: 1.25rem;
   }
-  h1 {
-    font-size: medium;
+  .belgium > h1 {
+    font-size: 1.6rem;
+    font-weight: 600;
   }
+  .btn {
+    font-size: 1.2rem;
+  }
+
   .linkApp,
   .linkBelgium,
-  .country,
-  .city {
-    font-size: small;
-  }
-}
-@media (max-width: 640px) {
-  .belgium,
-  .section {
-    background-color: white;
-    font-size: small;
-  }
-  h3 {
-    font-size: medium;
-  }
-  h1 {
-    font-size: large;
-  }
-  .linkApp,
-  .linkBelgium,
+  .linkTransport,
   .country,
   .city {
     font-size: medium;
+    font-size: 1.2rem;
+    font-style: italic;
+  }
+  .linkApp:hover,
+  .linkBelgium:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    font-size: medium;
+    font-size: 1.3rem;
+    font-style: italic;
+  }
+
+  .belgium .img {
+    width: 120px;
+    height: 115px;
+    margin-bottom: 5px;
+    border-radius: 50%;
+  }
+  .belgium .img:hover {
+    transition: 1.5s;
+    width: 125px;
+    height: 120px;
+  }
+  .images {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    justify-items: space-between;
+    margin-left: 0;
+  }
+}
+@media (min-width: 768px), (min-width: 1024px) {
+  .belgium > .section {
+    background-color: white;
+    font-size: 1.4rem;
+    width: fit-content;
+    flex-wrap: wrap;
+  }
+  .belgium > h3 {
+    font-size: 1.45rem;
+  }
+  .belgium > h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+  .btn {
+    font-size: 1.4rem;
+  }
+
+  .linkApp,
+  .linkBelgium,
+  .linkTrip,
+  .linkTransport,
+  .country,
+  .city {
+    font-size: 1.4rem;
+  }
+  .linkApp:hover,
+  .linkBelgium:hover,
+  .linkTrip:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    font-size: 1.5rem;
+    transition: 1.5s;
+  }
+
+  .belgium .img {
+    width: 190px;
+    height: 180px;
+    margin-bottom: 5px;
+    border-radius: 50%;
+  }
+  .belgium .img:hover {
+    transition: 1.5s;
+    width: 195px;
+    height: 185px;
+  }
+  .images {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media (min-width: 1280px), (min-width: 1536px) {
+  .belgium > .section {
+    background-color: white;
+    font-size: 1.5rem;
+    font-style: italic;
+    flex-wrap: wrap;
+  }
+
+  .belgium > h3 {
+    font-size: 1.55rem;
+  }
+  .belgium > h1 {
+    font-size: 2.1rem;
+    font-weight: 600;
+  }
+  .btn {
+    font-size: 1.5rem;
+  }
+
+  .linkBelgium,
+  .linkApp,
+  .linkTrip,
+  .linkTransport,
+  .country,
+  .city {
+    font-size: 1.5rem;
+  }
+  .linkBelgium:hover,
+  .linkApp:hover,
+  .linkTrip:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    font-size: 1.55rem;
+    transition: 1.5s;
+  }
+
+  .belgium .img {
+    width: 250px;
+    height: 260px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+  }
+  .belgium .img:hover {
+    transition: 1.5s;
+    width: 255px;
+    height: 265px;
+  }
+  .images {
+    display: grid;
+    margin-left: 60px;
+    justify-content: space-evenly;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
   }
 }

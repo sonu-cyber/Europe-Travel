@@ -1,56 +1,98 @@
 .nav {
   display: flex-inline;
   justify-content: space-around;
-  height: max-height;
+  height: 100vh;
   width: 100vw;
+  font-size: 0.8rem;
   margin: 0px;
 }
 .nav h1 {
   display: flex;
   justify-content: center;
   align-items: center;
+  font-size: 1.2rem;
   margin-bottom: 60px;
   color: #80775c;
 }
 .nav a {
   color: rgb(233, 99, 26);
-  padding: 25px;
+  padding: 15px;
   margin-top: 80px;
   margin-left: 35px;
-  font-size: 1.4rem;
-  color: #574a24;
+  font-size: 1rem;
+  color: #907219ff;
   justify-content: center;
   align-items: center;
 }
 .nav a:hover {
-  font-size: 1.6rem;
+  font-size: 1.1rem;
   transition: 0.5s;
-  padding: 25px;
-  background-color: #d1b664ff;
-  color: #907219ff;
-  border-radius: 10px;
+  padding: 17px;
+  background-color: rgb(193, 188, 161);
+  color: #574a24;
+  border-radius: 3px;
+  border: 2px solid #907219ff;
+  box-shadow: 3px 5px grey;
 }
-.nav section {
+.nav .section {
   display: flex;
-  margin: 40px 0px;
-  font-size: 1.4rem;
+  margin: 10px auto;
+  padding-top: 120px;
+  font-size: 0.8rem;
   font-family: cursive;
   color: #3c3624ff;
 }
-/* @media (max-width: 250px) {
+
+@media (min-width: 640px), (min-width: 768px) {
   .nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-right: 10px;
+    font-size: 1.2rem;
+  }
+  .nav h1 {
+    font-size: 1.4rem;
+  }
+  .nav a {
+    font-size: 1.2rem;
+  }
+  .nav a:hover {
+    font-size: 1.3rem;
+  }
+  .nav .section {
+    font-size: 1.2rem;
   }
 }
-@media (max-width: 640px) {
+
+@media (min-width: 1024px), (min-width: 1280px) {
   .nav {
-    display: flex-inline;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
+    font-size: 1.3rem;
+  }
+  .nav h1 {
+    font-size: 1.5rem;
+  }
+  .nav a {
+    font-size: 1.3rem;
+  }
+  .nav a:hover {
+    font-size: 1.4rem;
+  }
+  .nav .section {
+    font-size: 1.3rem;
   }
 }
- */
+
+@media (min-width: 1536px) {
+  .nav {
+    font-size: 1.4rem;
+  }
+  .nav h1 {
+    font-size: 1.5rem;
+  }
+  .nav a {
+    font-size: 1.4rem;
+  }
+  .nav a:hover {
+    font-size: 1.5rem;
+  }
+  .nav .section {
+    font-size: 1.4rem;
+  }
+}

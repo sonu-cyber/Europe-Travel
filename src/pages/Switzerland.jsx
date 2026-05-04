@@ -103,9 +103,13 @@ export default function Switzerland() {
                 </Link>
             </section>
             <br />
-            <button onClick={() => navigate("/map?city=Geneva&lat=46.2044&lng=6.1432")}>Go to Geneva on Map</button>
+            <button className={styles.btn} onClick={() => navigate("/map?city=Geneva&lat=46.2044&lng=6.1432")}>
+                Go to Geneva on Map
+            </button>
             <br />
-            <button onClick={() => navigate("/map?city=Chamonix&lat=45.9237&lng=6.8694")}>Go to Chamonix on Map</button>
+            <button className={styles.btn} onClick={() => navigate("/map?city=Chamonix&lat=45.9237&lng=6.8694")}>
+                Go to Chamonix on Map
+            </button>
             <br />
             <Link className={styles.linkTrip} to="https://www.myswitzerland.com/en-in/">
                 Plan your itinerary to Geneva

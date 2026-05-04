@@ -1,23 +1,23 @@
 .cities {
   display: flex;
   flex-direction: column;
-  padding: 20px;
-  margin: 30px;
+  justify-content: center;
+  padding: 10px 10px;
+  margin: 10px auto;
   color: rgb(207, 67, 90);
-  font-size: 1.4rem;
+  font-size: 0.8rem;
 }
 .cities li {
   padding: 20px;
-  margin: 30px;
+  margin: 30px auto;
   list-style-type: none;
   border-radius: 15px;
 }
 .cities li:hover {
   font-size: larger;
-  border: 2px rgba(43, 118, 87, 1);
 }
 .cities .para {
-  color: rgb(145, 144, 141);
+  color: rgb(68, 68, 66);
 }
 .eachCity {
   padding: 20px;
@@ -51,21 +51,17 @@ h1 {
 .linkHome,
 .linkWelcome {
   color: #907219ff;
+  font-size: 1rem;
   font-style: italic;
 }
 .linkHome:hover,
 .linkWelcome:hover {
-  font-size: larger;
+  font-size: 1.05rem;
   transition: 0.5s;
   color: #574a24;
 }
 
-.linkWelcome:hover {
-  color: #574a24;
-  font-size: 1.6rem;
-  transition: 0.5s;
-}
-@media (max-width: 250px) {
+@media (min-width: 640px), (min-width: 768px) {
   .cities,
   .para,
   .span,
@@ -80,20 +76,26 @@ h1 {
   .perfumeStores,
   .impSites {
     background-color: white;
-    font-size: x-small;
+    font-size: 1.2rem;
   }
   h3 {
-    font-size: small;
+    font-size: 1.3rem;
   }
   h1 {
-    font-size: medium;
+    font-size: 1.4rem;
   }
   .linkHome,
   .linkWelcome {
-    font-size: small;
+    font-size: 1.3rem;
+  }
+  .linkHome:hover,
+  .linkWelcome:hover {
+    font-size: 1.35rem;
+    transition: 0.5s;
+    color: #574a24;
   }
 }
-@media (max-width: 640px) {
+@media (min-width: 1024px), (min-width: 1280px) {
   .cities,
   .para,
   .span,
@@ -108,16 +110,56 @@ h1 {
   .perfumeStores,
   .impSites {
     background-color: white;
-    font-size: small;
+    font-size: 1.3rem;
   }
   h3 {
-    font-size: medium;
+    font-size: 1.4rem;
   }
   h1 {
-    font-size: large;
+    font-size: 1.5rem;
   }
   .linkHome,
   .linkWelcome {
-    font-size: medium;
+    font-size: 1.4rem;
+  }
+  .linkHome:hover,
+  .linkWelcome:hover {
+    font-size: 1.45rem;
+    transition: 0.5s;
+    color: #574a24;
+  }
+}
+@media (min-width: 1536px) {
+  .cities,
+  .para,
+  .span,
+  .museums,
+  .palaces,
+  .shopping,
+  .restaurantsList,
+  .cafesList,
+  .foodTrucks,
+  .tgvTrains,
+  .localTrains,
+  .perfumeStores,
+  .impSites {
+    background-color: white;
+    font-size: 1.4rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+  .linkHome,
+  .linkWelcome {
+    font-size: 1.5rem;
+  }
+  .linkHome:hover,
+  .linkWelcome:hover {
+    font-size: 1.55rem;
+    transition: 0.5s;
+    color: #574a24;
   }
 }

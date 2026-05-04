@@ -1,108 +1,243 @@
 .switz {
   display: flex;
+  min-width: 200px;
   flex-direction: column;
-  font-size: 1.6rem;
-  padding: 20px 30px;
-  margin: 30px;
+  font-size: 0.8rem;
+  padding: 5px 6px;
+  margin: 6px;
 }
-h1 {
+.switz > h1 {
+  margin-top: 15px;
+  font-size: 1rem;
   color: #80775c;
 }
 .switz > h3 {
+  font-size: 0.9rem;
   color: #cca328ff;
 }
-.switz > section {
-  font-size: 1.4rem;
+.switz > .section {
+  font-size: 0.8rem;
   color: #3c3624ff;
-  padding: 10px;
-  margin: 15px;
+  padding: 5px;
+  margin: 8px;
   border-radius: 5px;
 }
-.linkTrip,
-.linkChamonix,
+.btn {
+  display: flex;
+  min-width: 30px;
+  max-width: 350px;
+  padding: 5px;
+  font-size: 0.8rem;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(199, 96, 96);
+}
+
 .linkApp,
-.linkTransport {
-  font-size: 1.4rem;
+.linkChamonix,
+.linkTrip,
+.linkTransport,
+.country,
+.city {
+  font-size: 0.8rem;
   color: #907219ff;
   font-style: italic;
 }
-.linkTrip:hover,
-.linkChamonix:hover,
 .linkApp:hover,
-.linkTransport:hover {
+.linkChamonix:hover,
+.linkTrip:hover,
+.linkTransport:hover,
+.country:hover,
+.city:hover {
   color: #574a24;
   font-size: larger;
-  transition: 0.5s;
-}
-.linkApp {
-  font-size: 1.6rem;
-  color: #574a24;
+  transition: 1.5s;
   font-style: italic;
 }
-.linkApp:hover {
-  color: #907219ff;
-  font-size: larger;
-  transition: 0.5s;
-}
-button {
-  justify-content: left;
-  background-color: rgb(244, 183, 139);
-  padding: 20px;
-  width: 300px;
-}
-.img {
-  width: 250px;
-  height: 200px;
-  margin-bottom: 10px;
+
+.switz .img {
+  flex: 1;
+  width: 50px;
+  height: 40px;
+  margin-bottom: 3px;
   border-radius: 50%;
 }
-.img:hover {
+.switz .img:hover {
   transition: 1.5s;
-  width: 265px;
-  height: 215px;
+  width: 55px;
+  height: 45px;
+  border-radius: 50%;
 }
 .images {
   display: grid;
   gap: 10px;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
 }
-@media (max-width: 250px) {
-  .switz,
-  .section {
-    background-color: white;
-    font-size: x-small;
+@media (min-width: 640px) {
+  .switz > .section {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.2rem;
+    padding: 15px 20px;
+    margin: 20px;
   }
-  h3 {
-    font-size: small;
+  .switz > h3 {
+    font-size: 1.25rem;
   }
-  h1 {
-    font-size: medium;
+  .switz > h1 {
+    font-size: 1.6rem;
+    font-weight: 600;
   }
-  .linkChamonix,
+  .btn {
+    font-size: 1.2rem;
+  }
+
   .linkApp,
-  .linkTrip,
-  .country,
-  .city {
-    font-size: small;
-  }
-}
-@media (max-width: 640px) {
-  .switz,
-  .section {
-    background-color: white;
-    font-size: small;
-  }
-  h3 {
-    font-size: medium;
-  }
-  h1 {
-    font-size: large;
-  }
   .linkChamonix,
-  .linkApp,
   .linkTrip,
+  .linkTransport,
   .country,
   .city {
     font-size: medium;
+    font-size: 1.2rem;
+    font-style: italic;
+  }
+  .linkApp:hover,
+  .linkChamonix:hover,
+  .linkTrip:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    font-size: medium;
+    font-size: 1.3rem;
+    font-style: italic;
+  }
+
+  .switz .img {
+    width: 120px;
+    height: 115px;
+    margin-bottom: 5px;
+    border-radius: 50%;
+  }
+  .switz .img:hover {
+    transition: 1.5s;
+    width: 125px;
+    height: 120px;
+  }
+  .images {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    justify-items: space-between;
+    margin-left: 0;
+  }
+}
+@media (min-width: 768px), (min-width: 1024px) {
+  .switz > .section {
+    background-color: white;
+    font-size: 1.4rem;
+    width: fit-content;
+    flex-wrap: wrap;
+  }
+  .switz > h3 {
+    font-size: 1.45rem;
+  }
+  .switz > h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
+  .btn {
+    font-size: 1.4rem;
+  }
+
+  .linkApp,
+  .linkChamonix,
+  .linkTrip,
+  .linkTransport,
+  .country,
+  .city {
+    font-size: 1.4rem;
+  }
+  .linkApp:hover,
+  .linkChamonix:hover,
+  .linkTrip:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    font-size: 1.5rem;
+    transition: 1.5s;
+  }
+
+  .switz .img {
+    width: 190px;
+    height: 180px;
+    margin-bottom: 5px;
+    border-radius: 50%;
+  }
+  .switz .img:hover {
+    transition: 1.5s;
+    width: 195px;
+    height: 185px;
+  }
+  .images {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media (min-width: 1280px), (min-width: 1536px) {
+  .switz > .section {
+    background-color: white;
+    font-size: 1.5rem;
+    font-style: italic;
+    flex-wrap: wrap;
+  }
+
+  .switz > h3 {
+    font-size: 1.55rem;
+  }
+  .switz > h1 {
+    font-size: 2.1rem;
+    font-weight: 600;
+  }
+  .btn {
+    font-size: 1.5rem;
+  }
+
+  .linkChamonix,
+  .linkApp,
+  .linkTrip,
+  .linkTransport,
+  .country,
+  .city {
+    font-size: 1.5rem;
+  }
+  .linkChamonix:hover,
+  .linkApp:hover,
+  .linkTrip:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    font-size: 1.55rem;
+    transition: 1.5s;
+  }
+
+  .switz .img {
+    width: 250px;
+    height: 260px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+  }
+  .switz .img:hover {
+    transition: 1.5s;
+    width: 255px;
+    height: 265px;
+  }
+  .images {
+    display: grid;
+    margin-left: 60px;
+    justify-content: space-evenly;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
   }
 }

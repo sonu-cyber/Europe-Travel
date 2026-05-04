@@ -80,16 +80,16 @@ export default function France() {
                 There are many cafe's, food trucks near the museums, you can try. There are a variety of bakeries with a
                 wide variety of pastries and here is a youtube video of the foods you can try in Paris.
                 <Link className={styles.linkTrip} to="https://www.youtube.com/watch?v=4OW2nRtVZPU">
-                    {" "}
-                    &nbsp; Check out this link.
+                    Check out this link.
                 </Link>
             </section>
             <Link className={styles.linkTrip} to="https://www.thrillophilia.com/2-days-in-paris">
-                {" "}
-                &nbsp; Check this website to plan your trip.
+                Check this website to plan your trip.
             </Link>
             <br />
-            <button onClick={() => navigate("/map?city=Paris&lat=48.875&lng=2.3514")}>Go to Paris on Map</button>
+            <button className={styles.btn} onClick={() => navigate("/map?city=Paris&lat=48.875&lng=2.3514")}>
+                Go to Paris on Map
+            </button>
             <br />
             <Link className={styles.linkFrance} to="https://www.visit-france.org/">
                 Plan your itinerary for France

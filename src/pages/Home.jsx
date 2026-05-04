@@ -23,7 +23,7 @@ export default function Home() {
                 You can use a variety of transportation available, like high speed trains like TGV to travel from one
                 European country to another. You can use local subways,trams, buses, cruises and taxis to travel within
                 the cities.
-                <Link className={styles.transport} to="transportation">
+                <Link className={styles.linkTransport} to="transportation">
                     Click here for more on Transportation !!
                 </Link>
             </section>
@@ -44,20 +44,21 @@ export default function Home() {
             <h3>Restaurants/Dining:</h3>
             <section className={styles.section}>
                 There are always small cafes, food trucks outside popular museums and castles selling the Belgian Waffle
-                in Brussels, Crepes and Waffles,Stroopwafel and Frites in Amsterdam.
+                in Brussels, Crepes and Waffles,Stroopwafel and Frites in Amsterdam, if you want to grab a bite.
             </section>
             <h3>Groceries:</h3>
             <section className={styles.section}>
-                You can also shop in the local grocery stores like Carrefour, in Brussels for noodles, packet foods,
+                You can also shop in the local grocery stores like Carrefour, in Brussels for noodles, packaged foods,
                 fresh Cous Cous salads,yoghurt, cheeze, bread , vegetables and fruits and other food items.
             </section>
             <br />
             <h3>Hotel:</h3>
             <section className={styles.section}>
-                Staying in comfortable hotels with kitchen in the rooms , so you can cook / make your own food, if
-                necessary and have a good night's rest is a good idea. If you are too busy visiting museums etc, you can
-                make your own sandwiches for dinner in the hotel. You can also cook your own dinner in the hotel rooms
-                with a kitchen, after you return from the visits and relax.
+                Stay in comfortable hotels with kitchen in the rooms , so you can cook / make your own food, if
+                necessary and have a good night's rest. It is a good idea. If you are visiting museums, palaces etc and
+                have children, you can make your own sandwiches in the hotel and carry them with you. You can also cook
+                your own dinner in the hotel rooms with a kitchen, after you return from the visits and relax.I
+                definitely recommend it if you have small children.
             </section>
             <h3>Shopping:</h3>
             <section className={styles.section}>
@@ -67,15 +68,17 @@ export default function Home() {
             </section>
             <section className={styles.section}>
                 <h3>Final Thoughts:</h3>
-                Visiting Europe was a unique experience. This website will be updated when we visit more countries in
-                Europe!!
+                Visiting Europe was a unique experience. The culture is unique and it retains the balance of the
+                old/historic world and the modern world. It is nice to see that people still seem to have time to sit
+                and have a cup of tea or coffee with snacks, even in big cities like Brussels, Amsterdam etc.This
+                website will be updated when we visit more countries in Europe!!
             </section>
             <br />
-            <Link to="nav" className={styles.linkHome}>
+            <Link to="/nav" className={styles.linkHome}>
                 Go to the Welcome page!
             </Link>
             <br />
-            <Link to="about" className={styles.linkWelcome}>
+            <Link to="/about" className={styles.linkWelcome}>
                 Go to About Page!
             </Link>
             <br />

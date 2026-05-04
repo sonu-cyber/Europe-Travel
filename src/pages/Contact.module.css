@@ -1,14 +1,15 @@
 .contact {
   display: flex;
   flex-direction: column;
-  margin: 20px;
-  padding: 15px;
-  font-size: 1.4rem;
+  padding: 0px 30px;
+  font-size: 0.8rem;
 }
-.contact > h1 {
+h1 {
+  font-size: 1.2rem;
   color: #80775c;
 }
-.contact > h3 {
+h3 {
+  font-size: 1.1rem;
   color: #cca328ff;
 }
 .linkContact {
@@ -18,39 +19,57 @@
 .linkContact:hover {
   color: #3c3624ff;
 }
-@media (max-width: 250px) {
+@media (min-width: 640px), (min-width: 768px) {
   .contact,
   .section {
     background-color: white;
-    font-size: x-small;
+    font-size: 1.2rem;
   }
   h3 {
-    font-size: small;
+    font-size: 1.3rem;
   }
   h1 {
-    font-size: medium;
+    font-size: 1.4rem;
   }
   .linkHome,
   .linkWelcome,
   .linkContact {
-    font-size: small;
+    font-size: 1.3rem;
   }
 }
-@media (max-width: 640px) {
+@media (min-width: 1024px), (min-width: 1280px) {
   .contact,
   .section {
     background-color: white;
-    font-size: small;
+    font-size: 1.3rem;
   }
   h3 {
-    font-size: medium;
+    font-size: 1.4rem;
   }
   h1 {
-    font-size: large;
+    font-size: 1.5rem;
   }
   .linkHome,
   .linkWelcome,
   .linkContact {
-    font-size: medium;
+    font-size: 1.4rem;
+  }
+}
+@media (min-width: 1536px) {
+  .contact,
+  .section {
+    background-color: white;
+    font-size: 1.5rem;
+  }
+  h3 {
+    font-size: 1.6rem;
+  }
+  h1 {
+    font-size: 1.7rem;
+  }
+  .linkHome,
+  .linkWelcome,
+  .linkContact {
+    font-size: 1.6rem;
   }
 }

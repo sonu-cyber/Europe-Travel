@@ -21,26 +21,6 @@ import {CountriesProvider} from "./components/contexts/CountriesContext";
 import "./App.css";
 
 function App() {
-    /*  const base_url = "http://localhost:8000";
-    const [countries, setCountries] = useState([]);
-    const [isLoading, setIsLoading] = useState(false);
-
-    useEffect(() => {
-        async function fetchCountries() {
-            try {
-                setIsLoading(true);
-                const res = await fetch(`${base_url}/countries`);
-                const data = await res.json();
-                console.log("data", data);
-                setCountries(data);
-            } catch (error) {
-                console.log("Error in getting the data from the json file", error);
-            } finally {
-                setIsLoading(false);
-            }
-        }
-        fetchCountries();
-    }, []); */
     return (
         <div className="app">
             <CountriesProvider>
@@ -59,7 +39,7 @@ function App() {
                         <Route path="/*" element={<PageNotFound />} />
                         <Route path="nav" element={<NavPage />} />
                         <Route path="city" element={<City />} />
-                        {/* <Route index element={<Navigate replace to="city" />} /> */}
+
                         <Route path="country" element={<Country />} />
                         <Route path="countryItem" element={<CountryItem />} />
 

@@ -61,7 +61,7 @@ export default function Netherlands() {
             </Link>
 
             <br />
-            <button onClick={() => navigate("/map?city=Amsterdam&lat=52.3676&lng=4.9041")}>
+            <button className={styles.btn} onClick={() => navigate("/map?city=Amsterdam&lat=52.3676&lng=4.9041")}>
                 Go to Amsterdam on Map
             </button>
             <br />

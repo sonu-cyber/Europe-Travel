@@ -27,8 +27,8 @@ export default function AppLayout({isLoading}) {
             <br />
             <section className={styles.section}>
                 These are the 4 countries we visited in Europe. You can visit each country page by clicking on the
-                country names. There is information with links about planning your trip,plan your itinerary, places to
-                visit,using the transportation, places to eat and hotels to book.
+                country names. There is information with links about planning your trip, plan your itinerary, places to
+                visit, using the transportation, places to eat and hotels to book.
             </section>
             <Link className={styles.nav} to="/nav">
                 Go to the Welcome Page!!

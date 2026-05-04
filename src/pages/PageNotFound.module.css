@@ -1,5 +1,11 @@
 .pageNF {
   display: flex;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
   font-size: 1.4rem;
+  text-align: center;
+  font-style: italic;
   color: #3c3624ff;
 }

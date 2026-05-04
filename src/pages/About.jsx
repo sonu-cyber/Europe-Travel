@@ -42,7 +42,7 @@ export default function About() {
                 Go to Contacts!
             </Link>
             <br />
-            <Link to="/transportation" className={styles.linkContact}>
+            <Link to="/transportation" className={styles.linkTransport}>
                 Go to Transportation!
             </Link>
         </div>

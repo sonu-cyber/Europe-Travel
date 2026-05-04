@@ -3,17 +3,17 @@
   flex-direction: column;
   width: 100vw;
   height: 100vh;
-  margin-bottom: -120px;
 }
 .headerA {
   display: flex;
   width: 100vw;
   height: 15vh;
-  font-size: 3.2rem;
+  font-size: 1.4rem;
   color: rgba(201, 201, 197, 0.673);
   font-weight: 600;
   justify-content: center;
   align-items: center;
+  padding-bottom: 0px;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background-color: #645321;
 }
@@ -24,9 +24,9 @@
   height: 45vh;
   justify-content: space-around;
   align-items: center;
-  padding: 20px;
+  padding-bottom: 20px;
   margin-top: 0px;
-  font-size: 1.2rem;
+  font-size: 0.8rem;
   z-index: 2000;
 }
 .h1,
@@ -38,6 +38,7 @@
 .h7,
 .h8 {
   color: rgb(210, 30, 30);
+  font-style: italic;
 }
 .h1:hover,
 .h2:hover,
@@ -48,24 +49,18 @@
 .h7:hover,
 .h8:hover {
   color: rgb(102, 61, 61);
-  font-size: larger;
-  transition: 0.5s;
+  font-size: 1rem;
+  transition: 1.5s;
 }
-@media (max-width: 250px) {
-  .header {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    background-color: white;
-    font-size: x-small;
-  }
-  .head1,
-  .head2 {
-    display: flex-block;
-    color: #70d9b1;
-    padding: 100px;
-  }
+.headerA {
+  font-size: 1.4rem;
+}
+.headerA:hover {
+  font-size: 1.6rem;
+  transition: 1.5s;
+}
+
+@media (min-width: 640px), (min-width: 768px) {
   .h1,
   .h2,
   .h3,
@@ -74,22 +69,81 @@
   .h6,
   .h7,
   .h8 {
-    color: #70d9b1;
+    font-size: 1rem;
+  }
+  .headerA {
+    font-size: 1.6rem;
+  }
+  .h1:hover,
+  .h2:hover,
+  .h3:hover,
+  .h4:hover,
+  .h5:hover,
+  .h6:hover,
+  .h7:hover,
+  .h8:hover {
+    font-size: 1.2rem;
+  }
+  .headerA:hover {
+    font-size: 1.8rem;
+    transition: 1.5s;
   }
 }
-@media (max-width: 640px) {
-  .header {
-    justify-content: space-around;
-    align-items: center;
-    display: flex-block;
-    padding: 50px;
-    background-color: white;
-    font-size: small;
+@media (min-width: 1024px), (min-width: 1280px) {
+  .h1,
+  .h2,
+  .h3,
+  .h4,
+  .h5,
+  .h6,
+  .h7,
+  .h8 {
+    font-size: 1.2rem;
   }
-  .head1,
-  .head2 {
-    display: flex-block;
-    color: #70d9b1;
-    padding: 100px;
+  .headerA {
+    font-size: 1.8rem;
+  }
+  .h1:hover,
+  .h2:hover,
+  .h3:hover,
+  .h4:hover,
+  .h5:hover,
+  .h6:hover,
+  .h7:hover,
+  .h8:hover {
+    font-size: 1.4rem;
+  }
+  .headerA:hover {
+    font-size: 2rem;
+    transition: 1.5s;
+  }
+}
+@media (min-width: 1536px) {
+  .h1,
+  .h2,
+  .h3,
+  .h4,
+  .h5,
+  .h6,
+  .h7,
+  .h8 {
+    font-size: 1.4rem;
+  }
+  .headerA {
+    font-size: 2rem;
+  }
+  .h1:hover,
+  .h2:hover,
+  .h3:hover,
+  .h4:hover,
+  .h5:hover,
+  .h6:hover,
+  .h7:hover,
+  .h8:hover {
+    font-size: 1.6rem;
+  }
+  .headerA:hover {
+    font-size: 2.2rem;
+    transition: 1.5s;
   }
 }

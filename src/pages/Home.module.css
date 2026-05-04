@@ -1,97 +1,136 @@
 .home {
   display: flex;
+  min-width: 200px;
   flex-direction: column;
-  padding: 20px 30px;
-  margin: 30px;
-  font-size: 1.4rem;
-  color: #3c3624ff;
+  padding: 0px 30px;
+  font-size: 0.8rem;
 }
 .home h1 {
   display: flex;
+  font-size: 1.2rem;
   justify-content: center;
   color: #80775c;
 }
 .home h3 {
+  font-size: 1.1rem;
   color: #cca328ff;
 }
 
-.home section:hover {
-  color: #69592cff;
-  font-size: 1.6rem;
+.home .section {
+  font-size: 1rem;
 }
 .linkHome,
-.linkWelcome {
-  color: #907219ff;
-  font-size: 1.4rem;
-  font-style: italic;
-}
-.linkHome:hover {
-  color: #574a24;
-  font-size: larger;
-  transition: 0.5s;
-}
-
-.linkWelcome:hover {
-  color: #907219ff;
-  font-size: larger;
-  transition: 0.5s;
-}
+.linkWelcome,
+.linkTransport,
 .country,
 .city {
   color: #907219ff;
-  font-size: 1.4rem;
-  cursor: pointer;
+  font-size: 1.2rem;
   font-weight: 600;
   font-style: italic;
 }
 
+.linkHome:hover,
+.linkWelcome:hover,
+.linkTransport,
 .country:hover,
 .city:hover {
   color: #574a24;
-  font-size: larger;
-  transition: 0.5s;
+  font-size: 1.25rem;
+  transition: 1.5s;
 }
-.transport {
-  color: rgb(198, 125, 73);
-  font-style: italic;
-}
-@media (max-width: 250px) {
-  .about,
-  .section {
+
+@media (min-width: 640px) {
+  .home .section {
     background-color: white;
-    font-size: x-small;
+    font-size: 1.2rem;
   }
-  h3 {
-    font-size: small;
+  .home h3 {
+    font-size: 1.3rem;
   }
-  h1 {
-    font-size: medium;
+  .home h1 {
+    font-size: 1.4rem;
   }
   .linkHome,
   .linkWelcome,
-  .linkContact,
+  .linkTransport,
   .country,
   .city {
-    font-size: small;
+    color: #907219ff;
+    font-size: 1.4rem;
+    font-weight: 600;
+    font-style: italic;
+  }
+  .linkHome:hover,
+  .linkWelcome:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    color: #574a24;
+    font-size: 1.45rem;
+    transition: 1.5s;
   }
 }
-@media (max-width: 640px) {
-  .about,
-  .section {
+
+@media (min-width: 768px), (min-width: 1024px) {
+  .home .section {
     background-color: white;
-    font-size: small;
+    font-size: 1.3rem;
   }
-  h3 {
-    font-size: medium;
+  .home h3 {
+    font-size: 1.5rem;
   }
-  h1 {
-    font-size: large;
+  .home h1 {
+    font-size: 1.6rem;
   }
   .linkHome,
   .linkWelcome,
-  .linkContact,
+  .linkTransport,
   .country,
   .city {
-    font-size: medium;
+    color: #907219ff;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-style: italic;
+  }
+  .linkHome:hover,
+  .linkWelcome:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    color: #574a24;
+    font-size: 1.55rem;
+    transition: 1.5s;
+  }
+}
+@media (min-width: 1280px), (min-width: 1536px) {
+  .home .section {
+    background-color: white;
+    font-size: 1.5rem;
+  }
+  .home h3 {
+    font-size: 1.6rem;
+  }
+  .home h1 {
+    font-size: 1.7rem;
+  }
+  .linkHome,
+  .linkWelcome,
+  .linkTransport,
+  .country,
+  .city {
+    color: #907219ff;
+    font-size: 1.7rem;
+    font-weight: 600;
+    font-style: italic;
+  }
+  .linkHome:hover,
+  .linkWelcome:hover,
+  .linkTransport:hover,
+  .country:hover,
+  .city:hover {
+    color: #574a24;
+    font-size: 1.75rem;
+    transition: 1.5s;
   }
 }

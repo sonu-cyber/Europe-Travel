@@ -39,7 +39,7 @@ export default function Belgium() {
                 <img className={styles.img} src="\assets\Brussels\PXL_20250831_140305438.MP.jpg" />
             </div>
             <section className={styles.section}>
-                It is always good to at least have some places to visit on your mind. If you are not able to cover all
+                It is always good to at least plan some places to visit on your list. If you are not able to cover all
                 the museums it is ok. Prioritize your list and visit those places. Also, I suggest you spend a good
                 quantity of time at the place you visit and see all that is there to see. Check out all the popular
                 places and pick the ones that you like and are interested in.
@@ -64,7 +64,7 @@ export default function Belgium() {
             <section className={styles.section}>
                 You can always pick up some food from a food truck, if you are hungry. You can visit the many cafe's or
                 restaurants later in the evening and try out the delicious food. Or you can pick up some groceries at a
-                Carrefour supermarket and make yourself some food and watch a movie in your hotel room.&nbsp;
+                Carrefour supermarket and cook yourself some food and watch a movie in your hotel room.&nbsp;
                 <Link className={styles.linkBelgium} to="https://www.youtube.com/watch?v=nA_gYxQiVk0">
                     Click here to find out more!
                 </Link>
@@ -76,9 +76,17 @@ export default function Belgium() {
                     </Link>
                 </section>
                 <br />
+                <Link className={styles.linkTrip} to="https://www.visit.brussels/en/visitors/plan-your-trip">
+                    Check this website to plan your trip.
+                </Link>
+                <br />
             </section>
             <br />
-            <button onClick={() => navigate("/map?city=Brussels&lat=50.8477&lng=4.3572&zoom=12")}>
+
+            <button
+                className={styles.btn}
+                onClick={() => navigate("/map?city=Brussels&lat=50.8477&lng=4.3572&zoom=12")}
+            >
                 Go to Brussels on Map
             </button>
             <br />

@@ -16,32 +16,34 @@ export default function Country() {
     }
     return (
         <div className={styles.countries}>
-            <h1>Countries Visited</h1>
+            <h1>Countries </h1>
             <p className={styles.para}>
-                The list of countries we visited and the museums , palaces etc are listed here.{" "}
+                The list of countries we visited and the museums, palaces etc are listed here.{" "}
             </p>
             <p className={styles.para}>
-                Don't miss out using the TGV trains. These are most enjoyable to travel between countries in Europe.
+                Don't miss out on using the TGV trains. These are most enjoyable to travel between countries in Europe.
                 There is food and drink available on the train or you can pick up some at the train stations. This is a
                 fun way of seeing the countryside while you travel between countries.{" "}
             </p>
             <p className={styles.para}>
                 Use the local trains to go from your hotel to a museum or palace or each place of visit to another. A
                 website link is provided for each country, where you can plan your itinerary.This is in the countries
-                visited link.
+                link. This has information about the four countries we visited and the museums and palaces to
+                visit,restaurants to eat,shopping places,TGV train information, important sites etc.
             </p>
 
             <p className={styles.para}>
                 There is a lot of walking to do and climbing steps, especially in the subways and while viewing the
-                museums and palaces. Wearing comfortable clothes and shoes / sandals is helpful. You can check out the
-                Decathalon store or any outdoor accessory store in Paris, Brussels etc, if you need to purchase trekking
-                shoes or sandals, light jackets, rain jackets, winter jackets, gloves, socks etc. It can be quite cool
-                in the mountains and you can buy them in these stores, if you don't want to or don't remember to carry
-                them.
+                museums and palaces. Wearing comfortable clothes and shoes / sandals is recommended. You can check out
+                any sport store or the Decathalon store in Paris, Brussels etc, if you need to purchase trekking shoes
+                or sandals, light jackets, rain jackets, winter jackets, gloves, socks etc. It can be quite cool in the
+                mountains even in summer and you can buy them in these stores, if you don't want to or don't remember to
+                carry them.
             </p>
 
             <p className={styles.para}>
-                There are many places to shop , if you want to buy souvenirs, chocolates, perfumes or Tintin comics.
+                There are many places to shop , if you want to buy souvenirs, the best of chocolates, perfumes or Tintin
+                comics.
             </p>
             <ul>
                 {countries.map((country) => (
